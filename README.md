@@ -12,6 +12,7 @@ A curated collection of guides, databases, and resources for Crimson Desert.
 - [Best Early Game Weapons](https://crimsondeserthq.com/blog/best-early-game-weapons)
 - [Cooking & Food Healing Guide](https://crimsondeserthq.com/blog/cooking-food-healing-guide)
 - [Combat Guide — Parry, Block & Dodge](https://crimsondeserthq.com/blog/combat-guide-parry-dodge)
+- [Dye & Workshop Recipes Guide](https://bosscompass.com/red-desert/en/dye-guide.html) — BossCompass bilingual guide covering dye recipes and workshop unlocks
 
 ## ⚔️ Boss Strategies
 - [How to Beat the Reed Devil](https://crimsondeserthq.com/blog/how-to-beat-reed-devil)
